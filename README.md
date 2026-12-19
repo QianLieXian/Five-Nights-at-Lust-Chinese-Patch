@@ -2,11 +2,27 @@
 
 沿用游戏内置的 1,299 个简中对白块，默认启用简体中文。修订序章口吻、机械人偶称呼、任务文案及残留外语，修正字号标签。
 
-**适配游戏版本 0.4.2.3** · Windows x64 · 汉化日期 2026-12-19 · 非官方汉化 · 仅限成年人
+**适配游戏版本 0.4.2.3** · Windows x64 · Android · 汉化日期 2026-12-19 · 非官方汉化 · 仅限成年人
 
 游戏更新后，我可能没法及时跟进汉化。如果新版本用不了补丁，或发现漏译、错译，欢迎[提交 Issue](https://github.com/QianLieXian/Five-Nights-at-Lust-Chinese-Patch/issues/new)。请写明游戏版本、补丁版本和遇到问题的位置，有截图更好。请勿上传游戏本体或存档。
 
-## 下载与安装
+## Android 版 · 0.4.2.3
+
+1. 在 **Windows x64 电脑** 上下载 [Five-Nights-at-Lust-Android-ZH-CN.bat](https://github.com/QianLieXian/Five-Nights-at-Lust-Chinese-Patch/releases/download/v1.0.0/Five-Nights-at-Lust-Android-ZH-CN.bat)，与对应的原版 APK 放在同一可写文件夹。不要在手机上运行 BAT。
+2. 安装 [JDK 17 或更高版本](https://adoptium.net/temurin/releases/)，确保命令行能运行 java 和 keytool。双击 BAT。缺少 Node.js 24 或 Android Build Tools 35.0.0 时，可按提示输入 y 下载并校验。建议预留 4 GB 空间。
+3. 看到 OK 后，把同目录的 **Five-Nights-at-Lust-0.4.2.3-ZH-CN.apk** 传到手机安装。原版 APK 保持不变。此补丁不含游戏、签名私钥或存档。
+
+**安装前先备份存档。** 中文包与原版包名相同、签名不同，通常不能覆盖安装。卸载原版可能清空本地存档，无法确认备份可用时请保留原版。补丁首次运行会在 **%LOCALAPPDATA%\ItchChinesePatch** 创建本机签名文件。请私下备份其中的 Five-Nights-at-Lust.p12 和配套密码文件，后续更新要沿用相同密钥。不要把它们发到 Issues。
+
+适配的原版 APK SHA-256 为 **4dc22bfac5c61b0c5d4d11da45b8b8a21d7caaf817b139280ae0afa3129d89f2**。
+
+安卓 BAT SHA-256 为 **4f96eaddbad77b392abf7b837c296d8f4f3fb5f4373bb533af0919f9849e4ba5**。
+
+已验证打包、签名和对齐，未在安卓真机上完整试玩。
+
+安卓源码在 android 目录。运行 powershell -NoProfile -File .\build-android.ps1 可重新生成安卓 BAT。
+
+## Windows 版下载与安装
 
 1. 从 [最新正式版](https://github.com/QianLieXian/Five-Nights-at-Lust-Chinese-Patch/releases/latest) 下载 **Five-Nights-at-Lust-ZH-CN.bat**，无需下载 Source code。
 2. 关闭游戏，把 BAT 放到原版 FiveNightsatLust.exe 同一目录。请使用可写目录，勿以管理员身份运行。
